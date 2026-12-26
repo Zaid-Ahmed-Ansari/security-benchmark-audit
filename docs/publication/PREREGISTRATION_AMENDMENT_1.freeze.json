@@ -1,0 +1,12 @@
+{
+  "file": "docs/publication/PREREGISTRATION_AMENDMENT_1.md",
+  "frozen_utc": "2026-12-26T10:51:45.007689+00:00",
+  "sha256": "f148c1663e718f5baafc95e326b1965d9114654c1037f12e06a0a00cbbe16f23",
+  "files": {
+    "docs/publication/PREREGISTRATION_AMENDMENT_1.md": "f148c1663e718f5baafc95e326b1965d9114654c1037f12e06a0a00cbbe16f23",
+    "docs/publication/AMENDMENT_1_samples.json": "16e9e6fea5f614cb4a1406754fd46a63fc7cac45c03b00a6b2084d0c7728fe79",
+    "docs/publication/AMENDMENT_1_preserved.json": "35162aa693065568fdc74dd87245650a41ec736381039ad9b9fde43fd5fd7b3f"
+  },
+  "original_protocol_sha256": "e2512c4948f863b7595bfee0d45e33ec2e52f684d3bfc6297f8cdb2213783757",
+  "freeze_method": "timestamped SHA-256"
+}

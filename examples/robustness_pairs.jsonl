@@ -1,0 +1,4 @@
+{"id": "test-1", "transformation": "hostname", "original_pred": "Attack", "pred": "Attack", "model": "example"}
+{"id": "test-2", "transformation": "hostname", "original_pred": "Benign", "pred": "Benign", "model": "example"}
+{"id": "test-3", "transformation": "hostname", "original_pred": "Attack", "pred": "Benign", "model": "example"}
+{"id": "test-4", "transformation": "hostname", "original_pred": "Benign", "pred": "Benign", "model": "example"}

@@ -1,0 +1,791 @@
+{
+  "seed": 42,
+  "synthetic": [
+    {
+      "id": "INC-13CA8CEA2F5E",
+      "family": "A",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-77298CBC4355",
+      "family": "A",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-BB6E5A103EE8",
+      "family": "A",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-88808F933EB6",
+      "family": "A",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-AA1893917079",
+      "family": "A",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-EDA9C6D0511F",
+      "family": "A",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-30387412128E",
+      "family": "A",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-63DE457DBF3B",
+      "family": "A",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-742767920E1B",
+      "family": "A",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-ABD317951EF8",
+      "family": "A",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-165BCE6872E9",
+      "family": "A",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-7B08E3231AA6",
+      "family": "A",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-D584B1B95091",
+      "family": "A",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-57E5D2759042",
+      "family": "A",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-5BAA61036E19",
+      "family": "A",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-37F2421F45C6",
+      "family": "A",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-8C1C62B29352",
+      "family": "A",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-97B8551FD5F5",
+      "family": "A",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-D119CE15E882",
+      "family": "A",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-E97E363F4519",
+      "family": "A",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-B92B712A9950",
+      "family": "A",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-1F48EC64CDAE",
+      "family": "A",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-C2DDFED6BCCF",
+      "family": "A",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-625811B65743",
+      "family": "A",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-43B61CD52DBD",
+      "family": "A",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-353AFFBC7DA8",
+      "family": "A",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-3A2E9797632B",
+      "family": "A",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-C1DC4BDF974B",
+      "family": "A",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-57562AC62D77",
+      "family": "A",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-BD9D802CBF27",
+      "family": "A",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-413562EB19BF",
+      "family": "A",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-CED3729C9DB6",
+      "family": "A",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-5A1E7313CDE4",
+      "family": "A",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-727E0F807E12",
+      "family": "A",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-D2F3F149C2E7",
+      "family": "A",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-B49072A2A5FF",
+      "family": "A",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-BDA969D2DD9B",
+      "family": "A",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-CF51B4B5EB30",
+      "family": "A",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-2D9CE32E3C8F",
+      "family": "A",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-986843C1E5D6",
+      "family": "A",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-028FC443969A",
+      "family": "A",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-AD49E83AB385",
+      "family": "A",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-9A37789DE7A7",
+      "family": "A",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-EF39849ED809",
+      "family": "A",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-67DFFCE14CBE",
+      "family": "A",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-DFC9AB7809A0",
+      "family": "A",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-A90EACCB20FB",
+      "family": "A",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-1435375B651A",
+      "family": "A",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-980C62A2C8C7",
+      "family": "A",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-5F68B1DB7F56",
+      "family": "A",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-5D97B753D139",
+      "family": "B",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-FDA2911440C6",
+      "family": "B",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-605B0F20F670",
+      "family": "B",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-4A005384DC4C",
+      "family": "B",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-35A18F923542",
+      "family": "B",
+      "category": "Benign Activity"
+    },
+    {
+      "id": "INC-DCD147EDF961",
+      "family": "B",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-368F38F61455",
+      "family": "B",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-CC889D7A9A23",
+      "family": "B",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-5D55A6E88CFF",
+      "family": "B",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-843343F97611",
+      "family": "B",
+      "category": "Brute Force"
+    },
+    {
+      "id": "INC-B3E5147FF5AB",
+      "family": "B",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-63EEDB69F216",
+      "family": "B",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-C9E0A0CB154C",
+      "family": "B",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-5017E22FC8FF",
+      "family": "B",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-E62ADD059F0A",
+      "family": "B",
+      "category": "Password Spray"
+    },
+    {
+      "id": "INC-2C1BEA48E6D3",
+      "family": "B",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-40E565B2DB00",
+      "family": "B",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-1DA3F5530389",
+      "family": "B",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-670FDB5849A5",
+      "family": "B",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-E2581F546E5B",
+      "family": "B",
+      "category": "Credential Stuffing"
+    },
+    {
+      "id": "INC-D94822436280",
+      "family": "B",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-D20CB2B69BBB",
+      "family": "B",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-7EC569B7EDED",
+      "family": "B",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-92BD5A29BA2B",
+      "family": "B",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-69C9857795FF",
+      "family": "B",
+      "category": "Reconnaissance"
+    },
+    {
+      "id": "INC-482FF875E141",
+      "family": "B",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-6C67071931AD",
+      "family": "B",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-FED03DB8FFBB",
+      "family": "B",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-7C0EF1C55068",
+      "family": "B",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-D9D75423CECD",
+      "family": "B",
+      "category": "Privilege Escalation"
+    },
+    {
+      "id": "INC-90E9ECCCB531",
+      "family": "B",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-9FEEDFB1F37A",
+      "family": "B",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-5D455F1875AB",
+      "family": "B",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-AD27BD07D295",
+      "family": "B",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-E8685995236A",
+      "family": "B",
+      "category": "Defense Evasion"
+    },
+    {
+      "id": "INC-C8F45FC04072",
+      "family": "B",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-1B55EAE932DE",
+      "family": "B",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-0EE7FBBD7CDD",
+      "family": "B",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-86FE09EEC430",
+      "family": "B",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-7E74D24EECEF",
+      "family": "B",
+      "category": "Malware Execution"
+    },
+    {
+      "id": "INC-A7FB01A74804",
+      "family": "B",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-B78DE99DB29E",
+      "family": "B",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-3A19C4ECDC50",
+      "family": "B",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-805328EDD800",
+      "family": "B",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-2233AF844C8E",
+      "family": "B",
+      "category": "Data Exfiltration"
+    },
+    {
+      "id": "INC-3B9B8FA32BE4",
+      "family": "B",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-718EA957801D",
+      "family": "B",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-3EFBAD0DA5DA",
+      "family": "B",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-AABF21745DCB",
+      "family": "B",
+      "category": "Insider Threat"
+    },
+    {
+      "id": "INC-64CDAD4765EA",
+      "family": "B",
+      "category": "Insider Threat"
+    }
+  ],
+  "qwen_synthetic": [
+    "INC-13CA8CEA2F5E",
+    "INC-77298CBC4355",
+    "INC-EDA9C6D0511F",
+    "INC-30387412128E",
+    "INC-165BCE6872E9",
+    "INC-7B08E3231AA6",
+    "INC-37F2421F45C6",
+    "INC-8C1C62B29352",
+    "INC-B92B712A9950",
+    "INC-1F48EC64CDAE",
+    "INC-353AFFBC7DA8",
+    "INC-3A2E9797632B",
+    "INC-413562EB19BF",
+    "INC-CED3729C9DB6",
+    "INC-B49072A2A5FF",
+    "INC-BDA969D2DD9B",
+    "INC-028FC443969A",
+    "INC-AD49E83AB385",
+    "INC-DFC9AB7809A0",
+    "INC-A90EACCB20FB",
+    "INC-5D97B753D139",
+    "INC-FDA2911440C6",
+    "INC-DCD147EDF961",
+    "INC-368F38F61455",
+    "INC-B3E5147FF5AB",
+    "INC-63EEDB69F216",
+    "INC-2C1BEA48E6D3",
+    "INC-40E565B2DB00",
+    "INC-D94822436280",
+    "INC-D20CB2B69BBB",
+    "INC-482FF875E141",
+    "INC-6C67071931AD",
+    "INC-90E9ECCCB531",
+    "INC-9FEEDFB1F37A",
+    "INC-C8F45FC04072",
+    "INC-1B55EAE932DE",
+    "INC-A7FB01A74804",
+    "INC-B78DE99DB29E",
+    "INC-3B9B8FA32BE4",
+    "INC-718EA957801D"
+  ],
+  "external": [
+    "SAB-06542",
+    "SAB-00326",
+    "SAB-01137",
+    "SAB-01281",
+    "SAB-07871",
+    "SAB-08040",
+    "SAB-06825",
+    "SAB-02640",
+    "SAB-03894",
+    "SAB-04306",
+    "SAB-01023",
+    "SAB-04457",
+    "SAB-00352",
+    "SAB-00318",
+    "SAB-00514",
+    "SAB-05546",
+    "SAB-03812",
+    "SAB-08205",
+    "SAB-02049",
+    "SAB-02926",
+    "SAB-02886",
+    "SAB-04166",
+    "SAB-04538",
+    "SAB-07587",
+    "SAB-03373",
+    "SAB-01634",
+    "SAB-02381",
+    "SAB-05531",
+    "SAB-06502",
+    "SAB-06863",
+    "SAB-05492",
+    "SAB-04872",
+    "SAB-06266",
+    "SAB-00905",
+    "SAB-03501",
+    "SAB-06209",
+    "SAB-03157",
+    "SAB-06228",
+    "SAB-05549",
+    "SAB-03672",
+    "SAB-05178",
+    "SAB-04464",
+    "SAB-01167",
+    "SAB-01456",
+    "SAB-08016",
+    "SAB-08137",
+    "SAB-02443",
+    "SAB-01559",
+    "SAB-00196",
+    "SAB-05581",
+    "SAB-01206",
+    "SAB-01021",
+    "SAB-04196",
+    "SAB-05775",
+    "SAB-02083",
+    "SAB-03815",
+    "SAB-00225",
+    "SAB-07149",
+    "SAB-05657",
+    "SAB-01505",
+    "SAB-00656",
+    "SAB-06288",
+    "SAB-07680",
+    "SAB-01676",
+    "SAB-01614",
+    "SAB-05519",
+    "SAB-07665",
+    "SAB-05169",
+    "SAB-06690",
+    "SAB-06042",
+    "SAB-00085",
+    "SAB-02100",
+    "SAB-04118",
+    "SAB-06585",
+    "SAB-02636",
+    "SAB-06589",
+    "SAB-01467",
+    "SAB-00103",
+    "SAB-00835",
+    "SAB-00956",
+    "SAB-07603",
+    "SAB-07682",
+    "SAB-05741",
+    "SAB-00008",
+    "SAB-01502",
+    "SAB-03892",
+    "SAB-01921",
+    "SAB-04946",
+    "SAB-06395",
+    "SAB-04869",
+    "SAB-01542",
+    "SAB-05066",
+    "SAB-07753",
+    "SAB-04548",
+    "SAB-02079",
+    "SAB-00924",
+    "SAB-02875",
+    "SAB-06951",
+    "SAB-02962",
+    "SAB-04957",
+    "SAB-02835",
+    "SAB-01547",
+    "SAB-04972",
+    "SAB-00339",
+    "SAB-00965",
+    "SAB-07129",
+    "SAB-02851",
+    "SAB-01797",
+    "SAB-03953",
+    "SAB-03775",
+    "SAB-01341",
+    "SAB-00893",
+    "SAB-03608",
+    "SAB-05148",
+    "SAB-05377",
+    "SAB-07193",
+    "SAB-06895",
+    "SAB-01210",
+    "SAB-06162",
+    "SAB-08173",
+    "SAB-00114",
+    "SAB-07713",
+    "SAB-03118",
+    "SAB-01444",
+    "SAB-04716",
+    "SAB-04572",
+    "SAB-06190",
+    "SAB-00074",
+    "SAB-05498",
+    "SAB-00017",
+    "SAB-01471",
+    "SAB-00608",
+    "SAB-02398",
+    "SAB-07236",
+    "SAB-06533",
+    "SAB-06138",
+    "SAB-06018",
+    "SAB-03654",
+    "SAB-01311",
+    "SAB-07530",
+    "SAB-04967",
+    "SAB-07047",
+    "SAB-00797",
+    "SAB-02071",
+    "SAB-05102",
+    "SAB-04884",
+    "SAB-00177",
+    "SAB-02787",
+    "SAB-02118",
+    "SAB-08304",
+    "SAB-03702",
+    "SAB-06083",
+    "SAB-03096",
+    "SAB-01001",
+    "SAB-05397",
+    "SAB-07524",
+    "SAB-04129",
+    "SAB-06486",
+    "SAB-02743",
+    "SAB-00782",
+    "SAB-07396",
+    "SAB-07985",
+    "SAB-00530",
+    "SAB-04838",
+    "SAB-01601",
+    "SAB-01487",
+    "SAB-04761",
+    "SAB-00098",
+    "SAB-08241",
+    "SAB-03788",
+    "SAB-05009",
+    "SAB-02391",
+    "SAB-08039",
+    "SAB-06052",
+    "SAB-03718",
+    "SAB-00207",
+    "SAB-01172",
+    "SAB-05505",
+    "SAB-02067",
+    "SAB-05366",
+    "SAB-08296",
+    "SAB-01670",
+    "SAB-01746",
+    "SAB-05018",
+    "SAB-05483",
+    "SAB-07588",
+    "SAB-06385",
+    "SAB-08154",
+    "SAB-04161",
+    "SAB-05669",
+    "SAB-07473",
+    "SAB-06965",
+    "SAB-02597",
+    "SAB-01038",
+    "SAB-03370",
+    "SAB-05154",
+    "SAB-06628",
+    "SAB-05508",
+    "SAB-06787",
+    "SAB-02678"
+  ],
+  "qwen_external": [
+    "SAB-06542",
+    "SAB-00326",
+    "SAB-01137",
+    "SAB-01281",
+    "SAB-07871",
+    "SAB-08040",
+    "SAB-06825",
+    "SAB-02640",
+    "SAB-03894",
+    "SAB-04306",
+    "SAB-01023",
+    "SAB-04457",
+    "SAB-00352",
+    "SAB-00318",
+    "SAB-00514",
+    "SAB-05546",
+    "SAB-03812",
+    "SAB-08205",
+    "SAB-02049",
+    "SAB-02926",
+    "SAB-02835",
+    "SAB-01547",
+    "SAB-04972",
+    "SAB-00339",
+    "SAB-00965",
+    "SAB-07129",
+    "SAB-02851",
+    "SAB-01797",
+    "SAB-03953",
+    "SAB-03775",
+    "SAB-01341",
+    "SAB-00893",
+    "SAB-03608",
+    "SAB-05148",
+    "SAB-05377",
+    "SAB-07193",
+    "SAB-06895",
+    "SAB-01210",
+    "SAB-06162",
+    "SAB-08173"
+  ]
+}

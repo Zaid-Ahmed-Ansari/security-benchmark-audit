@@ -1,0 +1,6 @@
+{"id": "train-1", "text": "SSH login failed repeatedly for admin on server-a", "label": "Attack", "split": "train", "group": "ssh"}
+{"id": "train-2", "text": "Scheduled health check completed on server-b", "label": "Benign", "split": "train", "group": "health"}
+{"id": "test-1", "text": "Attack: SSH login failed repeatedly for admin on server-a", "label": "Attack", "split": "test", "group": "ssh"}
+{"id": "test-2", "text": "Scheduled health check completed on server-b", "label": "Benign", "split": "test", "group": "health"}
+{"id": "test-3", "text": "Repeated failed remote desktop logins on workstation-c", "label": "Attack", "split": "test", "group": "rdp"}
+{"id": "test-4", "text": "Nightly backup finished successfully on server-d", "label": "Benign", "split": "test", "group": "backup"}

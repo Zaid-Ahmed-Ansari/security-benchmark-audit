@@ -1,0 +1,8 @@
+{"id": "test-1", "pred": "Attack", "condition": "random"}
+{"id": "test-2", "pred": "Benign", "condition": "random"}
+{"id": "test-3", "pred": "Attack", "condition": "random"}
+{"id": "test-4", "pred": "Benign", "condition": "random"}
+{"id": "test-1", "pred": "Attack", "condition": "grouped"}
+{"id": "test-2", "pred": "Benign", "condition": "grouped"}
+{"id": "test-3", "pred": "Benign", "condition": "grouped"}
+{"id": "test-4", "pred": "Attack", "condition": "grouped"}

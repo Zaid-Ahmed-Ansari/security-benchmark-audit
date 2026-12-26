@@ -1,0 +1,44 @@
+{
+  "dataset_version": "v3x",
+  "family": "B",
+  "seed": 42,
+  "record_count": 500,
+  "split_counts": {
+    "train": 400,
+    "test": 50,
+    "validation": 50
+  },
+  "class_counts": {
+    "Benign Activity": 50,
+    "Brute Force": 50,
+    "Password Spray": 50,
+    "Credential Stuffing": 50,
+    "Reconnaissance": 50,
+    "Privilege Escalation": 50,
+    "Defense Evasion": 50,
+    "Malware Execution": 50,
+    "Data Exfiltration": 50,
+    "Insider Threat": 50
+  },
+  "files": {
+    "argus_raw_v3x.jsonl": {
+      "sha256": "202afa6134962aaebbe36d622ea2e304e530733e30e65325049d8da81c931c0a",
+      "bytes": 2653805
+    },
+    "argus_condensed_v3x.jsonl": {
+      "sha256": "01947177630c7baa15e4be42deadceb1c4935b8ac40fd9eb70b312dc93de8e71",
+      "bytes": 609605
+    }
+  },
+  "protocol_sha256": "e2512c4948f863b7595bfee0d45e33ec2e52f684d3bfc6297f8cdb2213783757",
+  "generator_sha256": {
+    "argus/v3_families.py": "62a6bd31c1e4f7dfd76da97d83a9f692a99421b1ec380903044c8ed81247a0f0",
+    "argus/v3_render.py": "5842b4010b819acbb3ffac170487ddb871dccdd8c9e6740f9c9da5155a500ac7",
+    "generate_v3x_families.py": "28e73333e1b9e09d3f89aa63717ebffd9b30960aec1c09e83dc7d1e07df66945"
+  },
+  "notes": [
+    "Synthetic family B. Family A remains the unchanged datasets/v3.",
+    "Rendered with the unchanged v3 raw and condensed renderers.",
+    "Template-family identifiers are metadata only."
+  ]
+}

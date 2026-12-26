@@ -1,0 +1,61 @@
+{
+  "max_rule_accuracy": 0.2,
+  "max_template_overlap_frac": 0.35,
+  "files": [
+    {
+      "path": "datasets/v3/argus_raw_v3.jsonl",
+      "n": 1000,
+      "category_string_in_user": 0,
+      "legacy_or_argus_id_in_user": 0,
+      "scenario_id_in_user": 0,
+      "gold_mitre_in_user": 0,
+      "keyword_rule": {
+        "test_n": 100,
+        "correct": 0,
+        "abstain": 100,
+        "wrong": 0,
+        "accuracy": 0.0
+      },
+      "normalized_templates": {
+        "unique_of_n": 1000,
+        "n": 1000,
+        "train_test_overlap_templates": 0,
+        "test_unique_templates": 100,
+        "overlap_frac_of_test_templates": 0.0
+      },
+      "pass_category": true,
+      "pass_ids": true,
+      "pass_mitre": true,
+      "pass_rule": true,
+      "pass_templates": true
+    },
+    {
+      "path": "datasets/v3/argus_condensed_v3.jsonl",
+      "n": 1000,
+      "category_string_in_user": 0,
+      "legacy_or_argus_id_in_user": 0,
+      "scenario_id_in_user": 0,
+      "gold_mitre_in_user": 0,
+      "keyword_rule": {
+        "test_n": 100,
+        "correct": 0,
+        "abstain": 100,
+        "wrong": 0,
+        "accuracy": 0.0
+      },
+      "normalized_templates": {
+        "unique_of_n": 810,
+        "n": 1000,
+        "train_test_overlap_templates": 28,
+        "test_unique_templates": 98,
+        "overlap_frac_of_test_templates": 0.2857
+      },
+      "pass_category": true,
+      "pass_ids": true,
+      "pass_mitre": true,
+      "pass_rule": true,
+      "pass_templates": true
+    }
+  ],
+  "overall_pass": true
+}

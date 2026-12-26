@@ -1,0 +1,38 @@
+{
+  "dataset_version": "v3",
+  "seed": 42,
+  "record_count": 1000,
+  "split_counts": {
+    "train": 800,
+    "validation": 100,
+    "test": 100
+  },
+  "class_counts": {
+    "Benign Activity": 100,
+    "Brute Force": 100,
+    "Password Spray": 100,
+    "Credential Stuffing": 100,
+    "Reconnaissance": 100,
+    "Privilege Escalation": 100,
+    "Defense Evasion": 100,
+    "Malware Execution": 100,
+    "Data Exfiltration": 100,
+    "Insider Threat": 100
+  },
+  "files": {
+    "argus_raw_v3.jsonl": {
+      "sha256": "54ea31fa60d8f7f437a47800919999d7ea5f02fab20058cfc96a609585bd0da5",
+      "bytes": 4634857
+    },
+    "argus_condensed_v3.jsonl": {
+      "sha256": "8050cb4ede4c1b3f7178048008326a426649db37a85c7928295aa3d6d0e917f5",
+      "bytes": 1240556
+    }
+  },
+  "notes": [
+    "User text excludes category names, MITRE IDs, and scenario IDs.",
+    "legacy_scenario_id is metadata-only for v2 traceability.",
+    "No RAG variant in this release; retrieval is a later stage.",
+    "Historical v2 JSONL lives under datasets/v2/; evaluation artifacts under artifacts/historical/ (unchanged content)."
+  ]
+}
